@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #baeb90, #03a466);
+    color: white;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+}
+
+nav ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px;
+    text-align: center;
+}
+
+/* GLASS EFFECT */
+.glass {
+    background: rgba(255,255,255,0.1);
+    margin: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+/* CARDS */
+.card {
+    background: white;
+    color: black;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* SKILLS */
+.skills span {
+    background: white;
+    color: black;
+    padding: 8px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 20px;
+}
+
+/* FORM */
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: rgb(248, 245, 245);
+    color: rgb(13, 13, 13);
+    border: none;
+}
+
+/* HIDDEN TEXT */
+#hiddenText {
+    display: none;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+    nav ul {
+        flex-direction: column;
+    }
+}

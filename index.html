@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>✨ My Portfolio</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="glass">
+    <h1>Hi, I'm Camille 👩‍💻</h1>
+    <p>Future Web Developer</p>
+    <button onclick="toggleText()">View More</button>
+    <p id="hiddenText">Welcome to my interactive portfolio website!</p>
+</section>
+
+<section id="about" class="glass">
+    <h1>About Me</h1>
+    <p>BSIT Student at CvSU Tanza.</p>
+
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h1>Projects</h1>
+
+    <div class="card">
+        <h3>🌐 Website</h3>
+        <p>My first responsive website.</p>
+    </div>
+
+    <div class="card">
+        <h3>💻 Portfolio</h3>
+        <p>This modern portfolio project.</p>
+    </div>
+</section>
+
+<section id="resume" class="glass">
+    <h1>Resume</h1>
+    <p>Education: BSIT - CvSU</p>
+    <p>Skills: Web Development</p>
+
+    <button onclick="downloadCV()">Download CV</button>
+</section>
+
+<section id="contact">
+    <h1>Contact Me</h1>
+
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Name">
+        <input type="email" id="email" placeholder="Email">
+        <textarea id="message" placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+    <p id="error"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
